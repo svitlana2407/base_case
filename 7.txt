@@ -1,3 +1,5 @@
 plan test1
+Test case title: same title
+Steps to reproduce: 1,2,3
 
 plan test2
